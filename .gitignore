@@ -27,3 +27,6 @@ id_ed25519*
 *.log
 *.tmp
 *.bak
+
+# Arac oturum kaydi
+ascos-rotalink.json
